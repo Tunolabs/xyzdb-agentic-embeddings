@@ -1,8 +1,9 @@
 # xyzDB agentic benchmark — prebuilt embeddings
 
-Prebuilt embeddings for the xyzDB agentic benchmark, so you can run it without the slow
-(GPU-hungry) local embedding step. They are published as **release assets** (not tracked
-files), so this repository stays tiny and downloads are unmetered.
+Prebuilt embeddings for the agentic benchmark in the xyzDB engine repository —
+[`Tunolabs/xyzdb`](https://github.com/Tunolabs/xyzdb) (`benchmarks/agentic`) — so you can
+run it without the slow (GPU-hungry) local embedding step. They are published as **release
+assets** (not tracked files), so this repository stays tiny and downloads are unmetered.
 
 ## Contents (in the release assets)
 
@@ -42,8 +43,9 @@ Verify (sha256):
 
 ## Regenerating from source
 
-You do not need these files — the benchmark can rebuild identical-in-spirit embeddings
-from the public corpus (`fetch_corpus.sh` + `build_lme.py`). Rebuilding pins
+You do not need these files — the benchmark in [`Tunolabs/xyzdb`](https://github.com/Tunolabs/xyzdb)
+can rebuild identical-in-spirit embeddings from the public corpus (`fetch_corpus.sh` +
+`build_lme.py`). Rebuilding pins
 `sentence-transformers==5.1.2` (academic recall ~0.91); these prebuilt vectors were made
 with an earlier embedder line (~0.96). The cross-engine comparison is fair either way,
 because every engine loads the same vectors; the version only shifts the absolute recall.
